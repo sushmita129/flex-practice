@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .food {
+            display: flex;
+            /* border: 2px solid tomato; */
+            padding: 10px;
+            border-radius: 10px;
+            gap: 10px;
+        }
+
+        .food img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+
+        @media screen and (max-width:576px) {
+            /* .food {
+                display: block;
+            } */
+            .food img{
+                height: 70vh;
+            }
+        }
+        @media screen and (min-width:576px){
+            .salmon{
+                flex-direction: row-reverse;
+            }
+            .food div {
+            width: 50%;
+            }
+            .food img{
+                height: 70vh;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="food">
+            <div><img src="../images/drinks.webp" alt=""></div>
+            <div><p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque placeat quasi, cumque ad quaerat quidem,
+                repellendus ut asperiores reiciendis veniam sint quibusdam doloribus modi. Provident, soluta earum
+                necessitatibus similique, consequuntur sit sapiente deleniti asperiores, harum dolorum ad voluptatum
+                animi est.</p></div>
+        </div>
+        <div class="food salmon">
+            <div><img src="../images/salmon.webp" alt=""></div>
+            <div class="div"><p>Dolor, ad non quo doloribus quibusdam excepturi perspiciatis, assumenda esse ratione, consequatur libero?
+                Magnam, voluptatibus illum? Eaque architecto saepe reprehenderit adipisci! Unde, distinctio veritatis
+                quisquam incidunt deleniti est fuga vitae tempore laborum recusandae reiciendis sapiente ducimus ullam
+                quae, provident enim.</p></div>
+        </div>
+    </div>
+</body>
+
+</html>

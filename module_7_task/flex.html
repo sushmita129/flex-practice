@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .class-1{
+            background-color: burlywood;
+            padding: 10px;
+            border-radius: 20px;
+        }
+        .class-2{
+            background-color: hotpink;
+            padding: 10px;
+            border-radius: 20px;
+        }
+        .container{
+            display: flex;
+            /* border: 2px solid blue; */
+            margin: 0 auto;
+            gap: 10px;
+        }
+        @media screen and (max-width: 576px) {
+            .container{
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="class-1">
+            <h1>heading-1</h1>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Modi ea veritatis sunt deleniti, provident repellendus reprehenderit perspiciatis sequi esse eius?</p>
+        </div>
+        <div class="class-2">
+            <h1>heading-2</h1>
+            <p>Ipsa, cumque labore nesciunt saepe enim obcaecati laborum repellendus atque omnis! Laudantium iure itaque doloremque facere voluptas beatae consequuntur corporis!</p>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Saepe ullam repudiandae aperiam corrupti quasi tempora blanditiis in doloribus ut nam!</p>
+        </div>
+    </div>
+</body>
+</html>

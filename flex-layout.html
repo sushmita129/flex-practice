@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Document</title>
+
+    <style>
+        nav a {
+            text-decoration: none;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+        }
+        input{
+            margin-top: 10px;
+        }
+
+        .login {
+            display: flex;
+            flex-direction: column;
+            width: 50%;
+            border: 2px solid tomato;
+        }
+        .container{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border: 2px solid blueviolet;
+            height: 90vh;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="">Home</a>
+            <a href="">Profile</a>
+            <a href="">Blog</a>
+            <a href="">About</a>
+        </div>
+        <a href="">LogIn</a>
+    </nav>
+
+    <div class="container">
+        <h1>Please Login</h1>
+        <div class="login">
+            <input type="email" name="" id="" placeholder="Your Email" required>
+            <input type="password" name="" id="" placeholder="Your Password" required>
+            <input type="button" value="Login">
+        </div>
+    </div>
+</body>
+
+</html>

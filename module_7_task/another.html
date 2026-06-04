@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        button {
+            background-color: cadetblue;
+            padding: 10px;
+            font-size: 15px;
+            border-radius: 10px;
+        }
+
+        .food {
+            border: 2px solid blue;
+            /* padding: 10px; */
+            margin-bottom: 10px;
+            /* border-radius: 10px; */
+        }
+        .food img {
+                width: 100%;
+                height: auto;
+            }
+
+        @media screen and (min-width:700px){
+            .food {
+                display: flex;
+                gap: 10px;
+            }
+
+            .food div {
+                width: 50%;
+            }
+
+            .food .image {
+                width: 40%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="food">
+            <div class="image">
+                <img src="../images/salmon.webp" alt="">
+            </div>
+            <div class="details">
+                <h1>Beautiful Salmon Steak</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi sequi at, cumque repellendus quod
+                    quae velit natus doloremque veniam ex ullam, minima nemo deserunt autem? Lorem ipsum dolor sit amet
+                    consectetur, adipisicing elit. Sapiente esse quasi autem aliquid, fugiat repudiandae asperiores aut
+                    odit pariatur minus!</p>
+                <button type="submit">Order Now</button>
+            </div>
+        </div>
+        <div class="food">
+            <div class="image">
+                <img src="../images/pancake.jpg" alt="">
+            </div>
+            <div class="details">
+                <h1>Pancakes with Berrys</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Adipisci, quae! Nesciunt aliquam quam quis,
+                    a minus consequatur! Aliquam vel laudantium at laboriosam ex nisi eum. Lorem ipsum dolor sit amet
+                    consectetur adipisicing elit. Sed eaque iusto aut natus perspiciatis libero vero ducimus saepe
+                    asperiores porro.</p>
+                <button type="submit">Order Now</button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
